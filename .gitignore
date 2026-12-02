@@ -1,0 +1,34 @@
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local emotion history, settings, locks and generated reports
+data/
+outputs/
+downloads/
+*.sqlite3
+*.sqlite3-*
+*.db
+*.log
+*.tmp
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+
+# Editor / OS files
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+dist/
+build/
